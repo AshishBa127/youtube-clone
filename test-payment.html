@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Razorpay Test Payment</title>
+</head>
+<body>
+
+<h2>Razorpay Test Payment Form</h2>
+
+<p>
+    <strong>Instructions:</strong><br>
+    1. Open this file in your browser.<br>
+    2. Click the "Pay with Razorpay" button below.<br>
+    3. In the pop-up, click the "Success" button.
+</p>
+
+<button id="rzp-button1">Pay with Razorpay</button>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+var options = {
+    "key": "rzp_test_kB1EjAVjqIxHP4",
+    "amount": "359996", 
+    "currency": "INR",
+    "name": "Flipkart Clone Corp",
+    "description": "Test Transaction",
+    "image": "https://example.com/your_logo.png",
+    "order_id": "order_QnmJiNJtFLqVQ9",
+    "handler": function (response){
+        alert("Payment Successful!");
+    },
+    "prefill": {
+        "name": "Test User",
+        "email": "test.user@example.com",
+        "contact": "9999999999"
+    },
+    "theme": {
+        "color": "#3399cc"
+    }
+};
+var rzp1 = new Razorpay(options);
+document.getElementById('rzp-button1').onclick = function(e){
+    rzp1.open();
+    e.preventDefault();
+}
+</script>
+
+</body>
+</html>

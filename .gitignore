@@ -1,0 +1,23 @@
+# build / dependency folders
+node_modules/
+dist/
+build/
+
+# environment
+.env
+.env.*
+
+# logs
+*.log
+
+# big binaries & archives – DO NOT TRACK
+*.exe
+*.zip
+*.msi
+*.iso
+*.7z
+*.tar
+*.gz
+
+# optional: ignore whole backend project if you don't want it in this repo
+ecommerce-backend/
